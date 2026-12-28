@@ -1,0 +1,734 @@
+/* ==========================================================================
+   YUGMA 2027 — VERSION 3.0
+   Creamish & White Luxury Theme + YUGMA 2.0-Inspired Motion System
+   ========================================================================== */
+
+/* Base & Scrollbar */
+body {
+  background: var(--bg-void);
+  color: var(--text-primary);
+}
+
+::-webkit-scrollbar-track {
+  background: #f3ecdf;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #d49a3a, #9b6216);
+  border-radius: 999px;
+}
+
+/* Warm Cream Ambient Background */
+.ambient-bg {
+  background:
+    radial-gradient(ellipse 80% 55% at 15% 8%, rgba(255, 255, 255, 0.95), transparent 65%),
+    radial-gradient(ellipse 70% 50% at 88% 20%, rgba(242, 224, 190, 0.55), transparent 60%),
+    linear-gradient(180deg, #faf6ee 0%, #fffdf9 45%, #f5efe3 100%);
+}
+
+.ambient-grid {
+  background-image:
+    linear-gradient(to right, rgba(143, 91, 16, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(143, 91, 16, 0.055) 1px, transparent 1px);
+  background-size: 54px 54px;
+  mask-image: radial-gradient(ellipse 85% 75% at 50% 35%, #000 30%, transparent 100%);
+}
+
+.ambient-orb--violet {
+  background: radial-gradient(circle, rgba(212, 154, 58, 0.28), transparent 68%);
+}
+.ambient-orb--cyan {
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.95), rgba(236, 214, 176, 0.32) 45%, transparent 72%);
+}
+.ambient-orb--indigo {
+  background: radial-gradient(circle, rgba(166, 93, 59, 0.16), transparent 70%);
+}
+
+.ambient-noise {
+  opacity: 0.025;
+}
+
+.global-particle-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Alternate Sections (Soft Translucent Cream so Global Motion Shines Through) */
+.section--alt {
+  background: linear-gradient(180deg, rgba(243, 236, 223, 0.36), rgba(255, 255, 255, 0.42), rgba(243, 236, 223, 0.36));
+}
+
+.section-divider {
+  background: linear-gradient(90deg, transparent, rgba(184, 122, 30, 0.28), rgba(212, 154, 58, 0.35), transparent);
+}
+
+/* Eyebrow & Pills */
+.section-eyebrow {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(184, 122, 30, 0.28);
+  color: #8f5b10;
+  box-shadow: 0 4px 14px rgba(143, 91, 16, 0.08);
+}
+
+.pill {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(143, 91, 16, 0.18);
+  color: var(--text-secondary);
+}
+
+.pill--violet {
+  background: rgba(184, 122, 30, 0.1);
+  border-color: rgba(184, 122, 30, 0.32);
+  color: #8f5b10;
+}
+
+.pill--cyan {
+  background: rgba(212, 154, 58, 0.12);
+  border-color: rgba(201, 133, 40, 0.32);
+  color: #7d4e12;
+}
+
+.pill--indigo {
+  background: rgba(166, 93, 59, 0.1);
+  border-color: rgba(166, 93, 59, 0.28);
+  color: #844123;
+}
+
+.pill--teal {
+  background: rgba(77, 124, 107, 0.1);
+  border-color: rgba(77, 124, 107, 0.28);
+  color: #355e4f;
+}
+
+.pill--tba {
+  background: rgba(255, 253, 249, 0.92);
+  border-color: rgba(184, 122, 30, 0.25);
+  color: #6b5944;
+}
+
+.version-badge {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(248, 238, 219, 0.92));
+  border-color: rgba(184, 122, 30, 0.35);
+  color: #8f5b10;
+  box-shadow: 0 6px 20px rgba(184, 122, 30, 0.12);
+}
+
+/* Header & Navigation */
+.site-header.is-scrolled {
+  background: rgba(255, 253, 249, 0.88);
+  border-bottom: 1px solid rgba(184, 122, 30, 0.16);
+  box-shadow: 0 10px 30px -12px rgba(68, 46, 16, 0.12);
+}
+
+.brand-emblem {
+  background: linear-gradient(135deg, #fffdf9, #f5e6cc);
+  border-color: rgba(184, 122, 30, 0.35);
+  color: #9b6216;
+  box-shadow: 0 6px 18px rgba(184, 122, 30, 0.15);
+}
+
+.brand-name span {
+  color: #b87a1e;
+}
+
+.nav-links {
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(184, 122, 30, 0.16);
+  box-shadow: 0 4px 18px rgba(68, 46, 16, 0.06);
+}
+
+.nav-link {
+  color: #52473b;
+}
+
+.nav-link:hover,
+.nav-link.is-active {
+  color: #1c1712;
+  background: rgba(184, 122, 30, 0.12);
+}
+
+.nav-link.is-active {
+  color: #8f5b10;
+  font-weight: 600;
+}
+
+.nav-toggle {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(184, 122, 30, 0.25);
+}
+.nav-toggle span {
+  background: #1c1712;
+}
+
+/* Mobile Drawer */
+.drawer-backdrop {
+  background: rgba(28, 23, 18, 0.32);
+}
+.mobile-drawer {
+  background: rgba(255, 253, 249, 0.97);
+  border-left-color: rgba(184, 122, 30, 0.2);
+}
+.mobile-drawer__link {
+  color: var(--text-secondary);
+  border-bottom-color: rgba(184, 122, 30, 0.1);
+}
+.mobile-drawer__link.is-active,
+.mobile-drawer__link:hover {
+  color: #8f5b10;
+  background: rgba(184, 122, 30, 0.08);
+}
+
+/* Buttons */
+.btn--primary {
+  background: var(--grad-btn);
+  color: #fffdf9;
+  box-shadow: 0 10px 26px -8px rgba(155, 98, 22, 0.45);
+}
+.btn--primary:hover {
+  box-shadow: 0 16px 34px -8px rgba(155, 98, 22, 0.55);
+  transform: translateY(-2px) scale(1.015);
+}
+
+.btn--secondary {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(184, 122, 30, 0.28);
+  color: #2c2319;
+  box-shadow: 0 4px 14px rgba(68, 46, 16, 0.06);
+}
+.btn--secondary:hover {
+  background: #ffffff;
+  border-color: rgba(184, 122, 30, 0.52);
+  color: #8f5b10;
+  transform: translateY(-2px);
+}
+
+.btn--ghost {
+  color: #52473b;
+  background: rgba(255, 255, 255, 0.55);
+  border-color: rgba(184, 122, 30, 0.16);
+}
+.btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.95);
+  color: #8f5b10;
+}
+
+/* Hero Section — Bright Cream & White Editorial Showcase */
+.hero__art {
+  opacity: 0.18;
+  filter: sepia(0.55) saturate(1.15) brightness(1.18) contrast(0.95);
+  mix-blend-mode: multiply;
+}
+
+.hero__scrim {
+  background:
+    radial-gradient(ellipse 75% 65% at 50% 42%, rgba(255, 253, 249, 0.42), rgba(250, 246, 238, 0.88) 72%, #faf6ee 100%),
+    linear-gradient(180deg, rgba(250, 246, 238, 0.4) 0%, transparent 30%, #faf6ee 98%);
+}
+
+.hero__orbit {
+  border-color: rgba(184, 122, 30, 0.22);
+  box-shadow: 0 0 80px rgba(212, 154, 58, 0.14);
+}
+.hero__orbit::before,
+.hero__orbit::after {
+  border-color: rgba(184, 122, 30, 0.16);
+}
+
+.hero__title-row {
+  color: #1c1712;
+}
+.hero__title-year {
+  background: linear-gradient(120deg, #b87a1e 0%, #d49a3a 45%, #8f5b10 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero__version-inline {
+  color: #8f5b10;
+}
+
+/* Official YUGMA 2.0 Institutional & Chapter Logos Strip */
+.hero__logos-strip {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.65rem;
+}
+
+.hero__logo-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.42rem 0.9rem 0.42rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(184, 122, 30, 0.28);
+  box-shadow: 0 8px 22px -10px rgba(68, 46, 16, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  transition: transform 280ms var(--ease-spring), box-shadow 280ms ease, border-color 280ms ease;
+}
+
+.hero__logo-item:hover {
+  transform: translateY(-3px);
+  border-color: rgba(15, 34, 71, 0.45);
+  box-shadow: 0 14px 28px -10px rgba(15, 34, 71, 0.22);
+}
+
+.hero__logo-item img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: #ffffff;
+  padding: 2px;
+}
+
+.hero__logo-item span {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #0f2247;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .hero__logos-strip {
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+  }
+  .hero__logo-item {
+    padding: 0.34rem 0.72rem 0.34rem 0.42rem;
+  }
+  .hero__logo-item img {
+    width: 24px;
+    height: 24px;
+  }
+  .hero__logo-item span {
+    font-size: 0.7rem;
+  }
+}
+
+.hero__beacon {
+  background: linear-gradient(145deg, #0f2247 0%, #070e1f 100%);
+  border-color: rgba(59, 130, 246, 0.38);
+  color: #ffffff;
+  box-shadow: 0 24px 60px -18px rgba(7, 14, 31, 0.55), 0 0 0 1px rgba(96, 165, 250, 0.16);
+  animation: beaconFloat 6s ease-in-out infinite;
+}
+.hero__beacon-top,
+.hero__beacon-label {
+  color: #dbeafe;
+}
+.hero__beacon-ver {
+  background: linear-gradient(120deg, #ffffff 0%, #bfdbfe 55%, #60a5fa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero__beacon-row {
+  border-top-color: rgba(96, 165, 250, 0.18);
+  color: #dbeafe;
+}
+.hero__beacon-row span:last-child {
+  color: #ffffff;
+}
+
+/* Hero 4-Column Metrics Ribbon (Deep Royal Blue & Black with White Letters) */
+.hero__metrics {
+  background: rgba(59, 130, 246, 0.24);
+  border: 1px solid rgba(59, 130, 246, 0.36);
+  box-shadow: 0 22px 54px -16px rgba(7, 14, 31, 0.45);
+}
+.metric-cell {
+  background: linear-gradient(155deg, #0f2247 0%, #070e1f 100%);
+  color: #ffffff;
+}
+.metric-cell:hover {
+  background: linear-gradient(155deg, #163166 0%, #0b162f 100%);
+}
+.metric-cell__val {
+  background: linear-gradient(120deg, #ffffff 0%, #dbeafe 55%, #93c5fd 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.metric-cell__label {
+  color: #ffffff;
+}
+.metric-cell__note {
+  color: #bfdbfe;
+}
+
+.hero__meta-strip {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: rgba(184, 122, 30, 0.22);
+  color: var(--text-secondary);
+  box-shadow: 0 6px 18px rgba(68, 46, 16, 0.06);
+}
+.hero__meta-item svg {
+  color: #b87a1e;
+}
+.hero__meta-sep {
+  background: rgba(184, 122, 30, 0.28);
+}
+
+.scroll-cue {
+  color: var(--text-muted);
+}
+.scroll-cue__mouse {
+  border-color: rgba(184, 122, 30, 0.42);
+}
+.scroll-cue__mouse::before {
+  background: #b87a1e;
+}
+
+/* Deep Royal Blue & Black Cards with Crisp White Typography on Cream Canvas */
+.glass-card,
+.metric-card,
+.faq-item,
+.timeline-card,
+.about-host-card,
+.hack-stat,
+.prize-callout,
+.prize-tier {
+  background: linear-gradient(145deg, #0f2247 0%, #070e1f 100%);
+  border-color: rgba(59, 130, 246, 0.32);
+  color: #ffffff;
+  box-shadow: 0 20px 48px -18px rgba(7, 14, 31, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition:
+    transform 420ms var(--ease-spring),
+    box-shadow 360ms var(--ease-out),
+    border-color 320ms var(--ease-out),
+    background 320ms var(--ease-out);
+}
+
+.glass-card::before {
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(96, 165, 250, 0.2),
+    transparent 62%
+  );
+}
+
+.glass-card:hover,
+.metric-card:hover,
+.timeline-card:hover,
+.hack-stat:hover,
+.prize-tier:hover,
+.about-host-card:hover {
+  background: linear-gradient(145deg, #163166 0%, #0b162f 100%);
+  border-color: rgba(96, 165, 250, 0.58);
+  box-shadow: 0 26px 56px -16px rgba(7, 14, 31, 0.58), 0 0 0 1px rgba(96, 165, 250, 0.28);
+  transform: translateY(-6px);
+}
+
+/* Crisp White & Ice-Blue Typography inside Blue-Black Boxes */
+.glass-card h3,
+.glass-card h4,
+.pillar-card__title,
+.domain-card__title,
+.award-card__title,
+.team-card__name,
+.timeline-card__title,
+.contact-card__title,
+.about-host-card__title,
+.hack-stat__val,
+.prize-tier__name,
+.prize-tier__amount,
+.faq-trigger,
+.faq-trigger span {
+  color: #ffffff;
+}
+
+.glass-card p,
+.pillar-card__desc,
+.domain-card__desc,
+.domain-card__subtitle,
+.award-card__meta,
+.team-card__role,
+.team-card__dept,
+.timeline-card__desc,
+.timeline-card__time,
+.contact-card__desc,
+.about-host-card__meta,
+.hack-stat__label,
+.hack-stat__note,
+.prize-callout__label,
+.prize-callout__note,
+.prize-tier__rank,
+.prize-tier__note,
+.faq-answer,
+.faq-answer p,
+.faq-answer__inner {
+  color: #e2eeff !important;
+}
+
+.prize-tier__amount {
+  background: none !important;
+  -webkit-text-fill-color: #ffffff !important;
+  color: #ffffff !important;
+}
+
+.contact-card__val,
+.contact-card__value,
+.contact-card__heading,
+.award-card__winner,
+.award-card__project {
+  color: #ffffff !important;
+}
+
+.glass-card .btn--secondary {
+  background: rgba(37, 99, 235, 0.32);
+  border-color: rgba(96, 165, 250, 0.52);
+  color: #ffffff !important;
+}
+.glass-card .btn--secondary:hover {
+  background: rgba(37, 99, 235, 0.55);
+  color: #ffffff !important;
+}
+
+.glass-card a,
+.contact-card__link,
+.team-card__phone {
+  color: #93c5fd;
+}
+.glass-card a:hover,
+.contact-card__link:hover,
+.team-card__phone:hover {
+  color: #ffffff;
+}
+
+.glass-card .pill,
+.prize-tier .pill {
+  background: rgba(37, 99, 235, 0.28);
+  border-color: rgba(96, 165, 250, 0.44);
+  color: #ffffff;
+}
+
+.metric-card__val,
+.prize-callout__val {
+  background: linear-gradient(120deg, #ffffff 0%, #dbeafe 55%, #93c5fd 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.pillar-card__icon,
+.domain-card__icon,
+.about-host-card__icon,
+.contact-card__icon,
+.team-avatar,
+.hack-stat__icon,
+.award-card__trophy {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.34), rgba(15, 34, 71, 0.9));
+  border-color: rgba(96, 165, 250, 0.44);
+  color: #ffffff;
+}
+
+.domain-card[data-accent="indigo"] .domain-card__icon,
+.domain-card[data-accent="teal"] .domain-card__icon,
+.domain-card[data-accent="violet"] .domain-card__icon,
+.domain-card[data-accent="cyan"] .domain-card__icon,
+.award-card[data-accent="indigo"] .award-card__trophy,
+.award-card[data-accent="teal"] .award-card__trophy {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.36), rgba(15, 34, 71, 0.92));
+  border-color: rgba(96, 165, 250, 0.46);
+  color: #ffffff;
+}
+
+/* Gallery */
+.gallery-card {
+  background: #ffffff;
+  border-color: rgba(184, 122, 30, 0.18);
+  box-shadow: var(--shadow-card);
+  transition: transform 420ms var(--ease-spring), box-shadow 360ms var(--ease-out);
+}
+.gallery-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: var(--shadow-elevated);
+}
+.gallery-placeholder {
+  background: linear-gradient(145deg, #fffdf9, #f3e8d4);
+}
+.gallery-card__overlay {
+  background: linear-gradient(180deg, transparent 25%, rgba(28, 23, 18, 0.78) 100%);
+  color: #fffdf9;
+}
+.gallery-card__overlay h3,
+.gallery-card__overlay p {
+  color: #fffdf9;
+}
+
+/* Hackathon Shell */
+.hackathon-shell {
+  background: linear-gradient(135deg, #fffdf9 0%, #f7eedc 100%);
+  border-color: rgba(184, 122, 30, 0.26);
+  box-shadow: var(--shadow-elevated);
+}
+.hackathon-bg-art {
+  opacity: 0.12;
+  filter: sepia(0.6) brightness(1.15);
+  mix-blend-mode: multiply;
+}
+.hackathon-scrim {
+  background: linear-gradient(125deg, rgba(255, 253, 249, 0.92), rgba(249, 241, 226, 0.86));
+}
+.prize-callout,
+.hackathon-feature,
+.prize-tier {
+  background: linear-gradient(145deg, #0f2247 0%, #070e1f 100%);
+  border-color: rgba(59, 130, 246, 0.32);
+  color: #ffffff;
+}
+
+/* Team Filters & Cards */
+.team-filter-btn {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(184, 122, 30, 0.2);
+  color: var(--text-secondary);
+}
+.team-filter-btn.is-active,
+.team-filter-btn:hover {
+  background: var(--grad-btn);
+  border-color: transparent;
+  color: #fffdf9;
+  box-shadow: 0 8px 20px rgba(155, 98, 22, 0.28);
+}
+
+/* Timeline */
+.timeline::before {
+  background: linear-gradient(180deg, rgba(184, 122, 30, 0.15), #b87a1e, rgba(184, 122, 30, 0.15));
+}
+.timeline-dot {
+  background: #fffdf9;
+  border-color: #b87a1e;
+  box-shadow: 0 0 0 5px rgba(212, 154, 58, 0.18);
+}
+
+/* FAQ */
+.faq-trigger {
+  color: #ffffff;
+}
+.faq-icon {
+  background: rgba(37, 99, 235, 0.28);
+  color: #ffffff;
+}
+.faq-item.is-open {
+  border-color: rgba(96, 165, 250, 0.56);
+  background: linear-gradient(145deg, #163166 0%, #0b162f 100%);
+}
+
+/* Footer */
+.site-footer {
+  background: linear-gradient(180deg, #f5efe3 0%, #ede3d0 100%);
+  border-top: 1px solid rgba(184, 122, 30, 0.2);
+}
+.footer-watermark {
+  color: rgba(184, 122, 30, 0.08);
+}
+.footer-bottom {
+  border-top-color: rgba(184, 122, 30, 0.16);
+}
+
+/* Modals & Lightbox & Toast */
+.modal-backdrop {
+  background: rgba(28, 23, 18, 0.45);
+  backdrop-filter: blur(8px);
+}
+.modal-panel,
+.lightbox-panel {
+  background: #fffdf9;
+  border-color: rgba(184, 122, 30, 0.28);
+  box-shadow: 0 32px 80px -16px rgba(44, 30, 10, 0.28);
+}
+.modal-close {
+  background: rgba(184, 122, 30, 0.1);
+  color: #8f5b10;
+}
+.toast {
+  background: #1c1712;
+  color: #fffdf9;
+  border-color: rgba(212, 154, 58, 0.45);
+}
+
+/* ==========================================================================
+   YUGMA 2.0-INSPIRED + ENHANCED MOTION SYSTEM
+   ========================================================================== */
+@keyframes beaconFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(0.4deg);
+  }
+}
+
+@keyframes zoomInReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.92) translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes cardPulseBorder {
+  0%, 100% {
+    box-shadow: var(--shadow-card);
+  }
+  50% {
+    box-shadow: 0 18px 42px -14px rgba(184, 122, 30, 0.2), 0 0 0 1px rgba(212, 154, 58, 0.22);
+  }
+}
+
+/* Smooth Yugma 2.0 style scroll-reveal zoom & fade */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px) scale(0.96);
+  transition:
+    opacity 720ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 720ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.reveal-delay-1 { transition-delay: 90ms; }
+.reveal-delay-2 { transition-delay: 180ms; }
+.reveal-delay-3 { transition-delay: 270ms; }
+
+/* Subtle 3D tilt support for interactive cards */
+.tilt-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Floating subtle emblem pulse */
+.brand-emblem svg {
+  transition: transform 420ms var(--ease-spring);
+}
+.brand-mark:hover .brand-emblem svg {
+  transform: rotate(18deg) scale(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__beacon,
+  .reveal {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}
