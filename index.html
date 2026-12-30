@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="./src/css/tokens.css" />
   <link rel="stylesheet" href="./src/css/styles.css" />
   <link rel="stylesheet" href="./src/css/cream-theme.css" />
+  <link rel="stylesheet" href="./src/css/extras.css" />
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -63,12 +64,21 @@
       </nav>
 
       <div class="nav-actions">
-        <button type="button" class="btn btn--primary btn--sm" data-action="register">
+        <div class="nav-search-wrap">
+          <button type="button" class="nav-search-btn" id="siteSearchBtn" aria-label="Search this site" aria-expanded="false" aria-controls="siteSearchPanel">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+          </button>
+          <div class="site-search-panel" id="siteSearchPanel" hidden>
+            <input id="siteSearchInput" class="site-search-input" type="search" placeholder="Search tracks, food, prizes, register..." aria-label="Search this site" autocomplete="off" />
+            <ul class="site-search-list" id="siteSearchList"></ul>
+          </div>
+        </div>
+        <a href="#register" class="btn btn--primary btn--sm">
           <span>Register</span>
           <svg class="arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
           </svg>
-        </button>
+        </a>
 
         <button type="button" class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
           <span></span>
@@ -187,6 +197,13 @@
               </a>
             </div>
 
+            <div class="hero__countdown" aria-label="Time until the hackathon starts">
+              <div class="cd-box"><b id="cdDays">--</b><span>Days</span></div>
+              <div class="cd-box"><b id="cdHours">--</b><span>Hours</span></div>
+              <div class="cd-box"><b id="cdMins">--</b><span>Minutes</span></div>
+              <div class="cd-box"><b id="cdSecs">--</b><span>Seconds</span></div>
+            </div>
+
             <div class="hero__meta-strip">
               <span class="hero__meta-item">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
@@ -232,11 +249,55 @@
         <!-- Metrics Strip -->
         <div class="hero__metrics reveal reveal-delay-2" id="heroMetrics"></div>
 
+        <div class="event-highlight-strip reveal reveal-delay-2">
+          <span>July 24–25, 2027 (Proposed)</span>
+          <span>ISE Block, Seminar Hall &amp; Labs</span>
+          <span>Free Entry • Meals Included • Limited-Edition T-Shirt</span>
+        </div>
+
         <div style="text-align:center;">
           <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
             <span class="scroll-cue__mouse" aria-hidden="true"></span>
             <span>Scroll to explore</span>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- LIVE EVENTS DASHBOARD -->
+    <section class="section section--alt" id="live">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Live Events &amp; Status</span>
+          <h2 class="section-title">Follow the hackathon <span class="gradient-text">as it happens.</span></h2>
+          <p class="section-subtitle">Updates automatically during the 24-hour event. All times are in IST. Toggle Preview Mode below to simulate the live dashboard.</p>
+        </div>
+        <div class="extras-grid-2">
+          <div class="glass-card reveal" style="padding:1.8rem;">
+            <span class="live-badge is-pre" id="liveBadge"><span class="live-pulse-dot"></span><span id="liveBadgeText">Coming soon</span></span>
+            <h3 style="margin:14px 0 6px;font-size:1.5rem;" id="liveNowTitle">--</h3>
+            <p id="liveNowDesc" style="margin:0;"></p>
+            <div class="live-progress-bar" aria-hidden="true"><i id="liveProgress"></i></div>
+            <small id="liveProgressText" style="color:#93c5fd;"></small>
+            <h4 style="margin:18px 0 6px;font-size:0.95rem;color:#ffffff;">Coming up</h4>
+            <ul class="live-upcoming-list" id="liveUpcoming"></ul>
+            <div class="live-preview-box">
+              <label style="display:flex;gap:8px;align-items:center;margin:0;cursor:pointer;">
+                <input type="checkbox" id="livePreviewCheck" style="width:auto;" />
+                <span>Preview mode: see how this looks during the event</span>
+              </label>
+              <div id="livePreviewRangeWrap" hidden>
+                <input type="range" id="livePreviewSlider" min="0" max="2010" step="5" value="600" aria-label="Simulated event time" />
+                <div id="livePreviewTime"></div>
+              </div>
+            </div>
+          </div>
+          <div class="glass-card reveal reveal-delay-1" style="padding:1.8rem;">
+            <h3 style="margin-bottom:10px;font-size:1.15rem;">Live updates feed</h3>
+            <ul class="live-feed-list" id="liveFeed" aria-live="polite"></ul>
+          </div>
         </div>
       </div>
     </section>
@@ -270,6 +331,25 @@
           </div>
 
           <div class="about-pillars" id="aboutPillars"></div>
+        </div>
+
+        <div style="margin-top:3.2rem;" class="reveal">
+          <h3 style="font-size:1.35rem;margin-bottom:0.4rem;color:#1c1712;">How other hackathons work</h3>
+          <p style="color:#52473b;margin-bottom:1.2rem;max-width:65ch;">Two real national hackathons so you know what to expect and how a hackathon helps students grow.</p>
+          <div class="extras-grid-2">
+            <article class="glass-card" style="padding:1.6rem;">
+              <h4 style="font-size:1.1rem;margin-bottom:0.6rem;">Smart India Hackathon 2026</h4>
+              <p><b>When:</b> Launched Aug 21, 2026; college rounds in Sep–Oct; Grand Finale in Dec 2026.</p>
+              <p style="margin-top:0.5rem;"><b>What is inside:</b> Real problem statements from government ministries and industry in software and hardware. Teams of six build a prototype in a 36-hour finale.</p>
+              <p style="margin-top:0.5rem;"><b>How it helps students:</b> Cash prizes, certificates, national recognition, and up to two mentors per team with travel reimbursement.</p>
+            </article>
+            <article class="glass-card" style="padding:1.6rem;">
+              <h4 style="font-size:1.1rem;margin-bottom:0.6rem;">iQOO Hackathon 2026</h4>
+              <p><b>When:</b> 30-hour city rounds in Bengaluru, Pune, Chennai, and Hyderabad (Aug–Sep), followed by the national Grand Finale in Bengaluru (Oct 9–11, 2026).</p>
+              <p style="margin-top:0.5rem;"><b>What is inside:</b> A phone-first hybrid mobile development challenge competing from city rounds to national championship.</p>
+              <p style="margin-top:0.5rem;"><b>How it helps students:</b> ₹40,00,000 prize pool and real practice building mobile apps against the clock.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -314,6 +394,58 @@
         </div>
 
         <div class="domains-grid" id="domainsGrid"></div>
+
+        <!-- Detailed Track Guides (Medhadrishti 3.0) -->
+        <div class="extras-grid-2 reveal" style="margin-top:2rem;">
+          <article class="glass-card" style="padding:1.8rem;">
+            <span class="pill">Track Guide 01</span>
+            <h3 style="margin:0.75rem 0 0.5rem;font-size:1.25rem;">Cognitive Science</h3>
+            <p>How minds notice, learn, remember, reason, and decide — joining psychology, neuroscience, linguistics, and AI.</p>
+            <div class="track-tags">
+              <span>Adaptive learning apps</span><span>Brain-inspired neural nets</span><span>Speech &amp; language assistants</span><span>Accessibility tools</span><span>Wellbeing &amp; focus</span>
+            </div>
+            <ul class="rule-list">
+              <li>Study helper adapting to how a student learns</li>
+              <li>Reading aid for people with dyslexia</li>
+              <li>Speech or sign helper making lessons accessible</li>
+            </ul>
+          </article>
+          <article class="glass-card" style="padding:1.8rem;">
+            <span class="pill">Track Guide 02</span>
+            <h3 style="margin:0.75rem 0 0.5rem;font-size:1.25rem;">Object Recognition</h3>
+            <p>Teaching computers to classify, detect, segment, and track objects in images and video using modern computer vision.</p>
+            <div class="track-tags">
+              <span>Python</span><span>OpenCV</span><span>PyTorch</span><span>TensorFlow</span><span>YOLO models</span><span>COCO datasets</span>
+            </div>
+            <ul class="rule-list">
+              <li>Waste sorter telling plastic, paper, and metal apart</li>
+              <li>Leaf disease detector for farmers</li>
+              <li>Helmet &amp; seat-belt checker for road safety</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- UN SDG THEMES & TEAM RULES -->
+    <section class="section section--alt" id="themes">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">Global Impact Themes</span>
+          <h2 class="section-title">Sustainable Development <span class="gradient-text">Goals (UN SDGs).</span></h2>
+          <p class="section-subtitle">Choose a problem connected to any of the 17 UN Sustainable Development Goals and build a responsible AI solution. Adapted from MIT RAISE Global AI Hackathon format.</p>
+        </div>
+        <div class="sdg-grid reveal" id="sdgGrid"></div>
+        <div class="glass-card reveal" style="padding:1.6rem;max-width:640px;margin:1.5rem auto 0;">
+          <h3 style="font-size:1.1rem;margin-bottom:0.5rem;">Team Rules &amp; Categories</h3>
+          <ul class="rule-list">
+            <li>Each team has <b>4 students</b> (aged 18 or older).</li>
+            <li>Members can be from <b>any department</b> — mix branches and skills.</li>
+            <li>One person registers for the whole team on the Register form below.</li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -365,7 +497,99 @@
 
             <div class="hackathon-features" id="hackathonFeatures"></div>
             <div class="prize-tiers" id="prizeTiers"></div>
+            <div class="extras-grid-3" style="margin-top:1.5rem;">
+              <div class="glass-card" style="padding:1.4rem;">
+                <h4 style="font-size:1rem;margin-bottom:0.35rem;">Certificates</h4>
+                <p>Every participant receives an official digital certificate.</p>
+              </div>
+              <div class="glass-card" style="padding:1.4rem;">
+                <h4 style="font-size:1rem;margin-bottom:0.35rem;">Internship Interviews</h4>
+                <p>Top teams meet industry partners for internship opportunities.</p>
+              </div>
+              <div class="glass-card" style="padding:1.4rem;">
+                <h4 style="font-size:1rem;margin-bottom:0.35rem;">24-Hour Mentoring</h4>
+                <p>Get code, AI architecture, and design feedback all night.</p>
+              </div>
+            </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- T-SHIRT PICKER & 24-HOUR FOOD MENU -->
+    <section class="section" id="perks">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">Participant Perks</span>
+          <h2 class="section-title">Your T-shirt &amp; <span class="gradient-text">24-hour food menu.</span></h2>
+          <p class="section-subtitle">Every registered participant gets a limited-edition jersey T-shirt and full meals throughout the hackathon.</p>
+        </div>
+        <div class="extras-grid-2">
+          <div class="glass-card reveal" style="padding:1.8rem;">
+            <h3 style="font-size:1.25rem;margin-bottom:0.6rem;">Pick Your T-Shirt Size</h3>
+            <p style="margin-bottom:1rem;">Unisex green jersey-material T-shirt with the college &amp; festival emblem, collected at check-in.</p>
+            <div class="sizes-row" id="shirtSizes"></div>
+            <p id="shirtSizeNote" style="font-weight:600;color:#93c5fd;"></p>
+          </div>
+          <div class="glass-card reveal reveal-delay-1" style="padding:1.8rem;">
+            <h3 style="font-size:1.25rem;margin-bottom:0.8rem;">Hackathon Food Menu</h3>
+            <div class="food-tabs" id="foodTabs"></div>
+            <ul class="food-menu-grid" id="foodMenuList"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- INTERACTIVE TEAM REGISTRATION -->
+    <section class="section section--alt" id="register">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">Team Sign-Up</span>
+          <h2 class="section-title">Register <span class="gradient-text">your team.</span></h2>
+          <p class="section-subtitle">4 students per team from any department. One person registers for the whole team.</p>
+        </div>
+        <div class="extras-grid-2" style="align-items:start;">
+          <div class="glass-card reveal" style="padding:1.8rem;">
+            <h3 style="font-size:1.2rem;margin-bottom:0.6rem;">Bring With You</h3>
+            <p>College ID card, laptop and charger, and an extension cord if you have one. High-speed Wi-Fi and power strips are provided in all labs.</p>
+            <ul class="rule-list" style="margin-top:1rem;">
+              <li>Venue: ISE Block, Seminar Hall &amp; Labs, JNNCE Shivamogga</li>
+              <li>Entry: Free for registered student teams</li>
+              <li>Includes: 4 meals, midnight snacks &amp; official T-shirt</li>
+            </ul>
+          </div>
+          <form class="glass-card reg-form reveal reveal-delay-1" id="teamRegForm" style="padding:1.8rem;" novalidate>
+            <label for="regTeam" style="margin-top:0;">Team name</label>
+            <input id="regTeam" required placeholder="e.g. Neural Builders" />
+            <label for="regLeader">Team leader’s name</label>
+            <input id="regLeader" required placeholder="Full name" />
+            <label for="regEmail">Email</label>
+            <input id="regEmail" type="email" required placeholder="leader@college.edu" />
+            <label for="regUsn">University seat number (USN)</label>
+            <input id="regUsn" required placeholder="e.g. 4JN24IS001" />
+            <label for="regShirt">Your T-shirt size</label>
+            <select id="regShirt"></select>
+            <label for="regFood">Food preference</label>
+            <select id="regFood">
+              <option>Vegetarian</option>
+              <option>Non-vegetarian</option>
+              <option>Vegan</option>
+              <option>Jain</option>
+            </select>
+            <label for="regTrack">Track</label>
+            <select id="regTrack">
+              <option>Cognitive Science</option>
+              <option>Object Recognition</option>
+            </select>
+            <div style="margin-top:16px;">
+              <button class="btn btn--primary" type="submit">Register Team</button>
+            </div>
+            <div class="reg-status" id="teamRegMsg" role="status"></div>
+          </form>
         </div>
       </div>
     </section>
@@ -567,5 +791,6 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script type="module" src="./src/js/main.js"></script>
+  <script type="module" src="./src/js/extras.js"></script>
 </body>
 </html>
