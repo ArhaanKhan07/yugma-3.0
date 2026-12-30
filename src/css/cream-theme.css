@@ -316,54 +316,54 @@ body {
 }
 
 .hero__beacon {
-  background: linear-gradient(135deg, #b87a1e 0%, #9b6216 52%, #7c4b0e 100%);
-  border-color: rgba(254, 243, 199, 0.35);
-  color: #ffffff;
-  box-shadow: 0 24px 60px -18px rgba(124, 75, 14, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.16);
+  background: linear-gradient(145deg, #f8ebd5 0%, #efdab7 100%);
+  border-color: rgba(184, 122, 30, 0.34);
+  color: #1c1712;
+  box-shadow: 0 22px 54px -18px rgba(124, 75, 14, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.85);
   animation: beaconFloat 6s ease-in-out infinite;
 }
 .hero__beacon-top,
 .hero__beacon-label {
-  color: #fef3c7;
+  color: #52473b;
 }
 .hero__beacon-ver {
-  background: linear-gradient(120deg, #ffffff 0%, #fef3c7 60%, #fde68a 100%);
+  background: linear-gradient(120deg, #8f5b10 0%, #b87a1e 60%, #7c4b0e 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 .hero__beacon-row {
-  border-top-color: rgba(254, 243, 199, 0.22);
-  color: #fef3c7;
+  border-top-color: rgba(184, 122, 30, 0.2);
+  color: #52473b;
 }
 .hero__beacon-row span:last-child {
-  color: #ffffff;
+  color: #1c1712;
 }
 
-/* Hero 4-Column Metrics Ribbon (Register Interest Gold Gradient with White Letters) */
+/* Hero 4-Column Metrics Ribbon (Soft Champagne with Crisp Dark Espresso Text) */
 .hero__metrics {
-  background: rgba(184, 122, 30, 0.25);
-  border: 1px solid rgba(254, 243, 199, 0.35);
-  box-shadow: 0 22px 54px -16px rgba(124, 75, 14, 0.38);
+  background: rgba(184, 122, 30, 0.2);
+  border: 1px solid rgba(184, 122, 30, 0.32);
+  box-shadow: 0 18px 44px -16px rgba(124, 75, 14, 0.18);
 }
 .metric-cell {
-  background: linear-gradient(135deg, #b87a1e 0%, #9b6216 52%, #7c4b0e 100%);
-  color: #ffffff;
+  background: linear-gradient(145deg, #f8ebd5 0%, #efdab7 100%);
+  color: #1c1712;
 }
 .metric-cell:hover {
-  background: linear-gradient(135deg, #c98824 0%, #a86c19 52%, #8f5b10 100%);
+  background: linear-gradient(145deg, #fcf2e1 0%, #f3e0c2 100%);
 }
 .metric-cell__val {
-  background: linear-gradient(120deg, #ffffff 0%, #fef3c7 60%, #fde68a 100%);
+  background: linear-gradient(120deg, #7c4b0e 0%, #b87a1e 60%, #8f5b10 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 .metric-cell__label {
-  color: #ffffff;
+  color: #1c1712;
 }
 .metric-cell__note {
-  color: #fef3c7;
+  color: #52473b;
 }
 
 .hero__meta-strip {
@@ -389,7 +389,7 @@ body {
   background: #b87a1e;
 }
 
-/* Register Interest Gold Gradient Cards with Crisp White Typography on Cream Canvas */
+/* Soft Champagne Cards with Crisp Warm Espresso Typography on Cream Canvas */
 .glass-card,
 .metric-card,
 .faq-item,
@@ -398,10 +398,10 @@ body {
 .hack-stat,
 .prize-callout,
 .prize-tier {
-  background: linear-gradient(135deg, #b87a1e 0%, #9b6216 52%, #7c4b0e 100%);
-  border-color: rgba(254, 243, 199, 0.32);
-  color: #ffffff;
-  box-shadow: 0 20px 48px -18px rgba(124, 75, 14, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  background: linear-gradient(145deg, #f8ebd5 0%, #efdab7 100%);
+  border-color: rgba(184, 122, 30, 0.32);
+  color: #1c1712;
+  box-shadow: 0 18px 42px -18px rgba(124, 75, 14, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.85);
   transition:
     transform 420ms var(--ease-spring),
     box-shadow 360ms var(--ease-out),
@@ -412,7 +412,7 @@ body {
 .glass-card::before {
   background: radial-gradient(
     420px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(255, 255, 255, 0.18),
+    rgba(255, 255, 255, 0.45),
     transparent 62%
   );
 }
@@ -423,13 +423,13 @@ body {
 .hack-stat:hover,
 .prize-tier:hover,
 .about-host-card:hover {
-  background: linear-gradient(135deg, #c98824 0%, #a86c19 52%, #8f5b10 100%);
-  border-color: rgba(254, 243, 199, 0.62);
-  box-shadow: 0 26px 56px -16px rgba(124, 75, 14, 0.52), 0 0 0 1px rgba(254, 243, 199, 0.28);
+  background: linear-gradient(145deg, #fcf2e1 0%, #f3e0c2 100%);
+  border-color: rgba(184, 122, 30, 0.56);
+  box-shadow: 0 24px 50px -16px rgba(124, 75, 14, 0.28), 0 0 0 1px rgba(184, 122, 30, 0.22);
   transform: translateY(-6px);
 }
 
-/* Crisp White & Soft Cream Typography inside Gold Boxes */
+/* Crisp Warm Espresso & Umber Typography inside Champagne Boxes */
 .glass-card h3,
 .glass-card h4,
 .pillar-card__title,
@@ -444,7 +444,7 @@ body {
 .prize-tier__amount,
 .faq-trigger,
 .faq-trigger span {
-  color: #ffffff;
+  color: #1c1712;
 }
 
 .glass-card p,
@@ -467,13 +467,13 @@ body {
 .faq-answer,
 .faq-answer p,
 .faq-answer__inner {
-  color: #fef3c7 !important;
+  color: #4a3e32 !important;
 }
 
 .prize-tier__amount {
   background: none !important;
-  -webkit-text-fill-color: #ffffff !important;
-  color: #ffffff !important;
+  -webkit-text-fill-color: #7c4b0e !important;
+  color: #7c4b0e !important;
 }
 
 .contact-card__val,
@@ -481,40 +481,40 @@ body {
 .contact-card__heading,
 .award-card__winner,
 .award-card__project {
-  color: #ffffff !important;
+  color: #1c1712 !important;
 }
 
 .glass-card .btn--secondary {
-  background: rgba(255, 255, 255, 0.2);
-  border-color: rgba(254, 243, 199, 0.52);
-  color: #ffffff !important;
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(184, 122, 30, 0.42);
+  color: #1c1712 !important;
 }
 .glass-card .btn--secondary:hover {
-  background: rgba(255, 255, 255, 0.32);
-  color: #ffffff !important;
+  background: #ffffff;
+  color: #7c4b0e !important;
 }
 
 .glass-card a,
 .contact-card__link,
 .team-card__phone {
-  color: #fde68a;
+  color: #7c4b0e;
 }
 .glass-card a:hover,
 .contact-card__link:hover,
 .team-card__phone:hover {
-  color: #ffffff;
+  color: #1c1712;
 }
 
 .glass-card .pill,
 .prize-tier .pill {
-  background: rgba(255, 255, 255, 0.18);
-  border-color: rgba(254, 243, 199, 0.44);
-  color: #ffffff;
+  background: rgba(255, 255, 255, 0.75);
+  border-color: rgba(184, 122, 30, 0.36);
+  color: #7c4b0e;
 }
 
 .metric-card__val,
 .prize-callout__val {
-  background: linear-gradient(120deg, #ffffff 0%, #fef3c7 60%, #fde68a 100%);
+  background: linear-gradient(120deg, #7c4b0e 0%, #b87a1e 60%, #8f5b10 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -527,9 +527,9 @@ body {
 .team-avatar,
 .hack-stat__icon,
 .award-card__trophy {
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.24), rgba(124, 75, 14, 0.65));
-  border-color: rgba(254, 243, 199, 0.45);
-  color: #ffffff;
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(184, 122, 30, 0.35);
+  color: #7c4b0e;
 }
 
 .domain-card[data-accent="indigo"] .domain-card__icon,
@@ -538,9 +538,9 @@ body {
 .domain-card[data-accent="cyan"] .domain-card__icon,
 .award-card[data-accent="indigo"] .award-card__trophy,
 .award-card[data-accent="teal"] .award-card__trophy {
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.24), rgba(124, 75, 14, 0.65));
-  border-color: rgba(254, 243, 199, 0.45);
-  color: #ffffff;
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(184, 122, 30, 0.35);
+  color: #7c4b0e;
 }
 
 /* Gallery */
@@ -583,9 +583,9 @@ body {
 .prize-callout,
 .hackathon-feature,
 .prize-tier {
-  background: linear-gradient(135deg, #b87a1e 0%, #9b6216 52%, #7c4b0e 100%);
-  border-color: rgba(254, 243, 199, 0.32);
-  color: #ffffff;
+  background: linear-gradient(145deg, #f8ebd5 0%, #efdab7 100%);
+  border-color: rgba(184, 122, 30, 0.32);
+  color: #1c1712;
 }
 
 /* Team Filters & Cards */
@@ -614,15 +614,15 @@ body {
 
 /* FAQ */
 .faq-trigger {
-  color: #ffffff;
+  color: #1c1712;
 }
 .faq-icon {
-  background: rgba(255, 255, 255, 0.22);
-  color: #ffffff;
+  background: rgba(255, 255, 255, 0.78);
+  color: #7c4b0e;
 }
 .faq-item.is-open {
-  border-color: rgba(254, 243, 199, 0.56);
-  background: linear-gradient(135deg, #c98824 0%, #a86c19 52%, #8f5b10 100%);
+  border-color: rgba(184, 122, 30, 0.56);
+  background: linear-gradient(145deg, #fcf2e1 0%, #f3e0c2 100%);
 }
 
 /* Footer */
