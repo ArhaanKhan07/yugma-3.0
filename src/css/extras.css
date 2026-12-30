@@ -100,7 +100,7 @@
   font-family: var(--font-accent);
   font-size: 1.45rem;
   font-weight: 800;
-  color: #7c4b0e;
+  color: #140f0a;
   line-height: 1.1;
 }
 
@@ -108,7 +108,8 @@
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #52473b;
+  color: #2c231a;
+  font-weight: 600;
 }
 
 .event-highlight-strip {
@@ -209,8 +210,9 @@
 }
 .live-upcoming-list time,
 .live-feed-list time {
-  color: #7c4b0e;
+  color: #4a2c06;
   font-size: 0.78rem;
+  font-weight: 600;
 }
 .live-feed-list {
   max-height: 300px;
@@ -220,7 +222,7 @@
   padding: 10px 0;
   border-bottom: 1px solid rgba(184, 122, 30, 0.18);
   font-size: 0.88rem;
-  color: #4a3e32;
+  color: #2c231a;
 }
 
 .live-preview-box {
@@ -228,7 +230,7 @@
   padding-top: 14px;
   border-top: 1px dashed rgba(184, 122, 30, 0.3);
   font-size: 0.84rem;
-  color: #4a3e32;
+  color: #2c231a;
 }
 .live-preview-box input[type="range"] {
   width: 100%;
@@ -430,7 +432,7 @@
 .rule-list {
   margin: 10px 0 0;
   padding-left: 18px;
-  color: #4a3e32;
+  color: #2c231a;
   font-size: 0.9rem;
   display: grid;
   gap: 6px;

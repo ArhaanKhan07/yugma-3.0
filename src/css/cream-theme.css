@@ -324,46 +324,50 @@ body {
 }
 .hero__beacon-top,
 .hero__beacon-label {
-  color: #52473b;
+  color: #241c14;
+  font-weight: 600;
 }
 .hero__beacon-ver {
-  background: linear-gradient(120deg, #8f5b10 0%, #b87a1e 60%, #7c4b0e 100%);
+  background: linear-gradient(120deg, #140f0a 0%, #5c3708 60%, #140f0a 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 .hero__beacon-row {
-  border-top-color: rgba(184, 122, 30, 0.2);
-  color: #52473b;
+  border-top-color: rgba(184, 122, 30, 0.24);
+  color: #2c231a;
 }
 .hero__beacon-row span:last-child {
-  color: #1c1712;
+  color: #0f0b08;
+  font-weight: 600;
 }
 
-/* Hero 4-Column Metrics Ribbon (Soft Champagne with Crisp Dark Espresso Text) */
+/* Hero 4-Column Metrics Ribbon (Soft Champagne with Deep Dark Text) */
 .hero__metrics {
-  background: rgba(184, 122, 30, 0.2);
-  border: 1px solid rgba(184, 122, 30, 0.32);
-  box-shadow: 0 18px 44px -16px rgba(124, 75, 14, 0.18);
+  background: rgba(184, 122, 30, 0.24);
+  border: 1px solid rgba(184, 122, 30, 0.36);
+  box-shadow: 0 18px 44px -16px rgba(124, 75, 14, 0.2);
 }
 .metric-cell {
   background: linear-gradient(145deg, #f8ebd5 0%, #efdab7 100%);
-  color: #1c1712;
+  color: #0f0b08;
 }
 .metric-cell:hover {
   background: linear-gradient(145deg, #fcf2e1 0%, #f3e0c2 100%);
 }
 .metric-cell__val {
-  background: linear-gradient(120deg, #7c4b0e 0%, #b87a1e 60%, #8f5b10 100%);
+  background: linear-gradient(120deg, #140f0a 0%, #5c3708 60%, #140f0a 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 .metric-cell__label {
-  color: #1c1712;
+  color: #0f0b08;
+  font-weight: 700;
 }
 .metric-cell__note {
-  color: #52473b;
+  color: #2c231a;
+  font-weight: 500;
 }
 
 .hero__meta-strip {
@@ -429,7 +433,7 @@ body {
   transform: translateY(-6px);
 }
 
-/* Crisp Warm Espresso & Umber Typography inside Champagne Boxes */
+/* Crisp Deep Dark Typography inside Champagne Boxes */
 .glass-card h3,
 .glass-card h4,
 .pillar-card__title,
@@ -444,7 +448,7 @@ body {
 .prize-tier__amount,
 .faq-trigger,
 .faq-trigger span {
-  color: #1c1712;
+  color: #0f0b08;
 }
 
 .glass-card p,
@@ -467,13 +471,13 @@ body {
 .faq-answer,
 .faq-answer p,
 .faq-answer__inner {
-  color: #4a3e32 !important;
+  color: #2c231a !important;
 }
 
 .prize-tier__amount {
   background: none !important;
-  -webkit-text-fill-color: #7c4b0e !important;
-  color: #7c4b0e !important;
+  -webkit-text-fill-color: #140f0a !important;
+  color: #140f0a !important;
 }
 
 .contact-card__val,
@@ -481,40 +485,42 @@ body {
 .contact-card__heading,
 .award-card__winner,
 .award-card__project {
-  color: #1c1712 !important;
+  color: #0f0b08 !important;
 }
 
 .glass-card .btn--secondary {
-  background: rgba(255, 255, 255, 0.78);
-  border-color: rgba(184, 122, 30, 0.42);
-  color: #1c1712 !important;
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(184, 122, 30, 0.45);
+  color: #0f0b08 !important;
 }
 .glass-card .btn--secondary:hover {
   background: #ffffff;
-  color: #7c4b0e !important;
+  color: #5c3708 !important;
 }
 
 .glass-card a,
 .contact-card__link,
 .team-card__phone {
-  color: #7c4b0e;
+  color: #4a2c06;
+  font-weight: 600;
 }
 .glass-card a:hover,
 .contact-card__link:hover,
 .team-card__phone:hover {
-  color: #1c1712;
+  color: #0f0b08;
 }
 
 .glass-card .pill,
 .prize-tier .pill {
-  background: rgba(255, 255, 255, 0.75);
-  border-color: rgba(184, 122, 30, 0.36);
-  color: #7c4b0e;
+  background: rgba(255, 255, 255, 0.82);
+  border-color: rgba(184, 122, 30, 0.4);
+  color: #4a2c06;
+  font-weight: 600;
 }
 
 .metric-card__val,
 .prize-callout__val {
-  background: linear-gradient(120deg, #7c4b0e 0%, #b87a1e 60%, #8f5b10 100%);
+  background: linear-gradient(120deg, #140f0a 0%, #5c3708 60%, #140f0a 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
