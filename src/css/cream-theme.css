@@ -316,45 +316,45 @@ body {
 }
 
 .hero__beacon {
-  background: linear-gradient(145deg, #0f2247 0%, #070e1f 100%);
-  border-color: rgba(59, 130, 246, 0.38);
+  background: linear-gradient(135deg, #b87a1e 0%, #9b6216 52%, #7c4b0e 100%);
+  border-color: rgba(254, 243, 199, 0.35);
   color: #ffffff;
-  box-shadow: 0 24px 60px -18px rgba(7, 14, 31, 0.55), 0 0 0 1px rgba(96, 165, 250, 0.16);
+  box-shadow: 0 24px 60px -18px rgba(124, 75, 14, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.16);
   animation: beaconFloat 6s ease-in-out infinite;
 }
 .hero__beacon-top,
 .hero__beacon-label {
-  color: #dbeafe;
+  color: #fef3c7;
 }
 .hero__beacon-ver {
-  background: linear-gradient(120deg, #ffffff 0%, #bfdbfe 55%, #60a5fa 100%);
+  background: linear-gradient(120deg, #ffffff 0%, #fef3c7 60%, #fde68a 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 .hero__beacon-row {
-  border-top-color: rgba(96, 165, 250, 0.18);
-  color: #dbeafe;
+  border-top-color: rgba(254, 243, 199, 0.22);
+  color: #fef3c7;
 }
 .hero__beacon-row span:last-child {
   color: #ffffff;
 }
 
-/* Hero 4-Column Metrics Ribbon (Deep Royal Blue & Black with White Letters) */
+/* Hero 4-Column Metrics Ribbon (Register Interest Gold Gradient with White Letters) */
 .hero__metrics {
-  background: rgba(59, 130, 246, 0.24);
-  border: 1px solid rgba(59, 130, 246, 0.36);
-  box-shadow: 0 22px 54px -16px rgba(7, 14, 31, 0.45);
+  background: rgba(184, 122, 30, 0.25);
+  border: 1px solid rgba(254, 243, 199, 0.35);
+  box-shadow: 0 22px 54px -16px rgba(124, 75, 14, 0.38);
 }
 .metric-cell {
-  background: linear-gradient(155deg, #0f2247 0%, #070e1f 100%);
+  background: linear-gradient(135deg, #b87a1e 0%, #9b6216 52%, #7c4b0e 100%);
   color: #ffffff;
 }
 .metric-cell:hover {
-  background: linear-gradient(155deg, #163166 0%, #0b162f 100%);
+  background: linear-gradient(135deg, #c98824 0%, #a86c19 52%, #8f5b10 100%);
 }
 .metric-cell__val {
-  background: linear-gradient(120deg, #ffffff 0%, #dbeafe 55%, #93c5fd 100%);
+  background: linear-gradient(120deg, #ffffff 0%, #fef3c7 60%, #fde68a 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -363,7 +363,7 @@ body {
   color: #ffffff;
 }
 .metric-cell__note {
-  color: #bfdbfe;
+  color: #fef3c7;
 }
 
 .hero__meta-strip {
@@ -389,7 +389,7 @@ body {
   background: #b87a1e;
 }
 
-/* Deep Royal Blue & Black Cards with Crisp White Typography on Cream Canvas */
+/* Register Interest Gold Gradient Cards with Crisp White Typography on Cream Canvas */
 .glass-card,
 .metric-card,
 .faq-item,
@@ -398,10 +398,10 @@ body {
 .hack-stat,
 .prize-callout,
 .prize-tier {
-  background: linear-gradient(145deg, #0f2247 0%, #070e1f 100%);
-  border-color: rgba(59, 130, 246, 0.32);
+  background: linear-gradient(135deg, #b87a1e 0%, #9b6216 52%, #7c4b0e 100%);
+  border-color: rgba(254, 243, 199, 0.32);
   color: #ffffff;
-  box-shadow: 0 20px 48px -18px rgba(7, 14, 31, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 48px -18px rgba(124, 75, 14, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.16);
   transition:
     transform 420ms var(--ease-spring),
     box-shadow 360ms var(--ease-out),
@@ -412,7 +412,7 @@ body {
 .glass-card::before {
   background: radial-gradient(
     420px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(96, 165, 250, 0.2),
+    rgba(255, 255, 255, 0.18),
     transparent 62%
   );
 }
@@ -423,13 +423,13 @@ body {
 .hack-stat:hover,
 .prize-tier:hover,
 .about-host-card:hover {
-  background: linear-gradient(145deg, #163166 0%, #0b162f 100%);
-  border-color: rgba(96, 165, 250, 0.58);
-  box-shadow: 0 26px 56px -16px rgba(7, 14, 31, 0.58), 0 0 0 1px rgba(96, 165, 250, 0.28);
+  background: linear-gradient(135deg, #c98824 0%, #a86c19 52%, #8f5b10 100%);
+  border-color: rgba(254, 243, 199, 0.62);
+  box-shadow: 0 26px 56px -16px rgba(124, 75, 14, 0.52), 0 0 0 1px rgba(254, 243, 199, 0.28);
   transform: translateY(-6px);
 }
 
-/* Crisp White & Ice-Blue Typography inside Blue-Black Boxes */
+/* Crisp White & Soft Cream Typography inside Gold Boxes */
 .glass-card h3,
 .glass-card h4,
 .pillar-card__title,
@@ -467,7 +467,7 @@ body {
 .faq-answer,
 .faq-answer p,
 .faq-answer__inner {
-  color: #e2eeff !important;
+  color: #fef3c7 !important;
 }
 
 .prize-tier__amount {
@@ -485,19 +485,19 @@ body {
 }
 
 .glass-card .btn--secondary {
-  background: rgba(37, 99, 235, 0.32);
-  border-color: rgba(96, 165, 250, 0.52);
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(254, 243, 199, 0.52);
   color: #ffffff !important;
 }
 .glass-card .btn--secondary:hover {
-  background: rgba(37, 99, 235, 0.55);
+  background: rgba(255, 255, 255, 0.32);
   color: #ffffff !important;
 }
 
 .glass-card a,
 .contact-card__link,
 .team-card__phone {
-  color: #93c5fd;
+  color: #fde68a;
 }
 .glass-card a:hover,
 .contact-card__link:hover,
@@ -507,14 +507,14 @@ body {
 
 .glass-card .pill,
 .prize-tier .pill {
-  background: rgba(37, 99, 235, 0.28);
-  border-color: rgba(96, 165, 250, 0.44);
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(254, 243, 199, 0.44);
   color: #ffffff;
 }
 
 .metric-card__val,
 .prize-callout__val {
-  background: linear-gradient(120deg, #ffffff 0%, #dbeafe 55%, #93c5fd 100%);
+  background: linear-gradient(120deg, #ffffff 0%, #fef3c7 60%, #fde68a 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -527,8 +527,8 @@ body {
 .team-avatar,
 .hack-stat__icon,
 .award-card__trophy {
-  background: linear-gradient(135deg, rgba(37, 99, 235, 0.34), rgba(15, 34, 71, 0.9));
-  border-color: rgba(96, 165, 250, 0.44);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.24), rgba(124, 75, 14, 0.65));
+  border-color: rgba(254, 243, 199, 0.45);
   color: #ffffff;
 }
 
@@ -538,8 +538,8 @@ body {
 .domain-card[data-accent="cyan"] .domain-card__icon,
 .award-card[data-accent="indigo"] .award-card__trophy,
 .award-card[data-accent="teal"] .award-card__trophy {
-  background: linear-gradient(135deg, rgba(37, 99, 235, 0.36), rgba(15, 34, 71, 0.92));
-  border-color: rgba(96, 165, 250, 0.46);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.24), rgba(124, 75, 14, 0.65));
+  border-color: rgba(254, 243, 199, 0.45);
   color: #ffffff;
 }
 
@@ -583,8 +583,8 @@ body {
 .prize-callout,
 .hackathon-feature,
 .prize-tier {
-  background: linear-gradient(145deg, #0f2247 0%, #070e1f 100%);
-  border-color: rgba(59, 130, 246, 0.32);
+  background: linear-gradient(135deg, #b87a1e 0%, #9b6216 52%, #7c4b0e 100%);
+  border-color: rgba(254, 243, 199, 0.32);
   color: #ffffff;
 }
 
@@ -617,12 +617,12 @@ body {
   color: #ffffff;
 }
 .faq-icon {
-  background: rgba(37, 99, 235, 0.28);
+  background: rgba(255, 255, 255, 0.22);
   color: #ffffff;
 }
 .faq-item.is-open {
-  border-color: rgba(96, 165, 250, 0.56);
-  background: linear-gradient(145deg, #163166 0%, #0b162f 100%);
+  border-color: rgba(254, 243, 199, 0.56);
+  background: linear-gradient(135deg, #c98824 0%, #a86c19 52%, #8f5b10 100%);
 }
 
 /* Footer */
